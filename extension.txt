@@ -1,0 +1,21 @@
+Circuit Break is a small game you play on a drawing while it animates. The picture works like a circuit.
+
+Most lines are only there to look at. A new Wire shape can carry power. A new Bulb shape is what you have to protect. Point, Line, and Path do not change. Old drawings and the tests that use them still work.
+
+Power comes from the gold ring. The shape slider moves that ring onto a wire, and the ring always sits on one. You cannot cut the wire the ring is sitting on.
+
+On Lanes, Hooks, and Arches the wires do not touch. A finished wire gets power only when the ring is on it. Cut a different wire, then move the ring onto that cut. The power stops there and does not come back. Leave the ring on a wire that still reaches the bulb and you lose.
+
+If wires touch, power can travel from one wire into the other. Cutting one does not turn the others off. Fork is two wires that touch, so cut both. Crown is three wires that touch, so cut all three. The shape slider still moves the ring, and you cannot cut the wire it is sitting on.
+
+A wire does nothing while it is still being drawn. It can carry power only after its drawing time is over. Power then flows through every finished wire that is still connected.
+
+You win if the bulb is still dark when the last path finishes. You lose if power gets to the bulb before then.
+
+In Circuit Game the speed slider only plays forward. Turn it up and wires finish sooner, so you have less time to choose. Turn it down and you get more time. It does not run backward. Other drawings still can.
+
+You play by clicking the canvas that is already on the page. The draw code is still a list of paths. One sample drawing will have wires and a bulb, so you can try the game without writing a circuit first.
+
+The circuit waits until you press Start, so you can read the rules and look at the wires first. Restart replays the shape in front of you. When the drawing ends, the page says You won or You lost and leaves that there.
+
+Circuit Game is a set of five shapes. A win on the first try adds to a streak. Retry still scores, but the streak goes back to zero and does not rise. Points start at 100 times the speed, and a longer streak multiplies that again, so a faster game and a longer streak both score more. When the set ends, that game's score is kept if it is the best, and the page says so in a few different ways. If you lose a shape, you miss it, the streak goes back to zero, and the page suggests a slower speed. The next shape starts after that. Clear every shape and you win the set, then you can play those same shapes at a higher speed. A run with a miss can be started over from the first shape. Each new game starts at zero points. The high score stays in the browser.
