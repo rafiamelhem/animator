@@ -1,5 +1,0 @@
-build/
-.provenance/
-.provenance-manifest
-.server_logs/
-*.zip
